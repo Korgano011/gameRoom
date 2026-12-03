@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tricks or Poker Privacy Policy</title>
+<style>
+  :root { --bg: #ffffff; --text: #1d1d1f; --muted: #6e6e73; --accent: #d70015; --line: #e5e5ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000000; --text: #f5f5f7; --muted: #a1a1a6; --accent: #ff453a; --line: #38383a; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  .date { color: var(--muted); margin: 0 0 24px; }
+  .summary { border-left: 4px solid var(--accent); padding: 4px 0 4px 16px; margin: 0 0 8px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tricks or Poker Privacy Policy</h1>
+  <p class="date">Effective December 3, 2026</p>
+
+  <p class="summary"><strong>Tricks or Poker does not collect any personal data.</strong>
+  Your players, avatars, and chip counts, stay on your device. Nothing is sent to us.</p>
+
+  <h2>What the app stores</h2>
+  <p>Tricks or Poker saves your players, avatars, and chip counts on your device. </p>
+  
+  <p>The app also allows you to place your chips in your hotel room safe for future use.</p>
+
+  <h2>Avatars</h2>
+  <p> The player designs an avatar of their liking.</p>
+
+  <h2>Outset of the Game</h2>
+  <p>The player starts with 0 chips. To play the poker games, the player can play video poker, or participate in a tournament.</p>
+
+  <h2>Poker Games</h2>
+  <p>The player has a choosing of Texas, Omaha, Pineapple hold em, or five card draw. There is also the option of joker, one eyed jacks, deuces, or nothing wild.</p>
+
+  <h2>Trick Taking Games</h2>
+  <p>Trick taking games are included if the player does not want to risk any chips.</p>
+<h3>The included trick taking games are</h3>
+<ul>
+<li>Hearts</li>
+<li>Spades</li>
+<li>Oh Hell</li>
+<li>Pedro</li>
+<li>California Jack</li>
+<li>Nines</li>
+<li>Ninety-Nine</li>
+<li>Pepper</li>
+<li>Domino Hearts</li>
+<li>400</li>
+<li>Big 4s</li>
+<li>All Fives</li>
+<li>Knaves</li>
+<li>Pisti</li>
+<li>Diamonds</li>
+<li>Pitch</li>
+</ul>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>No accounts or sign-in.</li>
+    <li>No analytics, tracking or advertising.</li>
+    <li>No third-party code that collects data.</li>
+    <li>No sharing or selling of data. We never receive any data to share.</li>
+  </ul>
+
+  <h2>Sharing your files</h2>
+  <p>Sharing of files is not used in this app.</p>
+
+  <h2>Children</h2>
+  <p>Tricks or Poker does not collect personal information from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy? Email <a href="mailto:operafan01@gmail.com">operafan01@gmail.com</a>.</p>
+
+  <footer>Econo Camera · <a href="support.html">Support</a></footer>
+</main>
+</body>
+</html>
