@@ -11,7 +11,7 @@ import SwiftUI
 struct dicee_swiftUIApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SelectionView()
         }
     }
 }
